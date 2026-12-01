@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Local data and generated exports
+data/raw/
+data/interim/
+data/processed/
+data/exports/
+!data/**/.gitkeep
+
+# Logs and temporary files
+logs/
+*.log
+tmp/
+.temp/
+.DS_Store
+Thumbs.db
