@@ -1,0 +1,66 @@
+# ===== Secrets and local configuration =====
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*$py.class
+build/
+dist/
+*.egg-info/
+.venv/
+venv/
+env/
+.python-version
+.ipynb_checkpoints/
+
+# ===== Local data and generated exports (keep folder structure via .gitkeep) =====
+data/raw/**/*
+data/interim/**/*
+data/processed/*
+data/exports/*
+data/review/*
+data/logs/*
+!data/**/.gitkeep
+!data/**/
+*.sqlite
+*.sqlite3
+*.db
+
+# ===== Reference material that must not be committed =====
+# Reference workbook contains third-party programme rows (schema reference only).
+glovels-catalogue-*.xlsx
+# Historical Glovels access investigation: kept locally, out of scope.
+docs/research/GLOVELS_INVESTIGATION.md
+
+# ===== Logs and temporary files =====
+/logs/
+*.log
+tmp/
+.temp/
+
+# ===== Caches and test artifacts =====
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+*.cache
+.http_cache/
+
+# ===== Editors / OS =====
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+.idea/
+*.swp
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
